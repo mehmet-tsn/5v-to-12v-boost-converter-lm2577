@@ -24,10 +24,10 @@ A custom 2-layer 5V-to-12V step-up (boost) Switching Mode Power Supply (SMPS) PC
 ![Schematic](boost-schematic.png)
 
 ### 3D PCB View
-![3D PCB View](pcb-3d (2).png)
+![3D PCB View](pcb-3d%20(2).png)
 
 ### 2D PCB Layout
-![2D PCB Layout](pcb-2d (2).png)
+![2D PCB Layout](pcb-2d%20(2).png)
 
 ---
 
